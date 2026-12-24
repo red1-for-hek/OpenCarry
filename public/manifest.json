@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "OpenCarry",
+  "version": "0.1.0",
+  "description": "Hit the limit? Carry your coding project to another AI.",
+  "permissions": ["activeTab", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "OpenCarry"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
