@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest an idea. Small, sharp ideas get built first.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem you hit
+      description: What were you trying to do when you hit this?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you propose
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Workarounds you tried

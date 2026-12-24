@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in OpenCarry broke or behaved wrongly.
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Click the OpenCarry icon to open the popup
+        2. Click ...
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part?
+      options:
+        - Popup (project view / copy handoff)
+        - Handoff prompt content (wrong or missing info)
+        - Redaction (missed or over-redacted secret)
+        - Install / build
+        - Background / storage
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome 131 / Edge 131
+    validations:
+      required: true

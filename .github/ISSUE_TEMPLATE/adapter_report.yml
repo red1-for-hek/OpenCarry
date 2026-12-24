@@ -1,0 +1,31 @@
+name: Site adapter broken or needed
+description: Report a site where the generic flow fails, or request automation for a specific AI chat site.
+labels: [adapter]
+body:
+  - type: dropdown
+    id: site
+    attributes:
+      label: Which site?
+      options:
+        - Z.ai
+        - Qwen Chat
+        - LM Arena
+        - Other (write it in the title)
+    validations:
+      required: true
+  - type: dropdown
+    id: fallback-works
+    attributes:
+      label: Does Copy & Paste still work?
+      options:
+        - 'Yes'
+        - 'No'
+    validations:
+      required: true
+  - type: textarea
+    id: what-broke
+    attributes:
+      label: What happened?
+      description: For automation requests — OpenCarry builds site adapters only from user-saved HTML samples with all personal data removed. See CONTRIBUTING.md, "Adding a site adapter".
+    validations:
+      required: true
